@@ -4,7 +4,7 @@ CREATE COMPUTE MODULE ace_cicd_poc_passthrough_Compute
 	CREATE FUNCTION Main() RETURNS BOOLEAN
 	BEGIN
 		
-		SET OutputRoot.XMLNSC.Output = 'Hi This is a sample message';
+		SET OutputRoot.XMLNSC.Output = 'Hi This is a sample message - from jenkins';
 		
 		RETURN TRUE;
 	END;
